@@ -1,0 +1,103 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: "Ubuntu", sans-serif;
+    background-color: #EAEFEF;
+}
+
+.content {
+    width: 500px;
+    margin: 0 auto;
+    background-color: white;
+}
+
+.logo-img {
+    width: 150px;
+}
+
+.profile-img, .user-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.logo-img, .profile-img {
+    margin: 8px 16px;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+h1, h2, h3 {
+    margin: 0;
+}
+
+h1 {
+    font-size: 20px;
+}
+
+h2 {
+    font-size: 18px;
+    font-weight: 200;
+    margin-top: 5px;
+}
+
+h3 {
+    font-size: 20px;
+    font-weight: 300;
+    margin-left: 12px;
+}
+
+p {
+    font-weight: bold;
+}
+
+.info-container {
+    display: flex;
+    flex-direction: column;
+    margin-top: 12px;
+
+}
+
+.header-post {
+    display: flow-root;
+}
+
+.user-img {
+    float: left;
+    margin: 10px 20px 20px 10px;
+}
+
+section .content {
+    margin-top: 5px;
+    padding-top: 20px;
+    padding-bottom: 16px;
+    background-color: white;
+    
+}
+
+.post-img {
+    width: 100%;
+}
+
+.icon {
+    width: 35px;
+    margin: 0 4px;
+}
+
+.icon:hover {
+    filter: drop-shadow(0 0 5px rgba(0, 0, 0, 0.5));
+    cursor: pointer;
+}
+
+.bottom-post {
+    margin: 10px 0 6px 12px;
+}
+
+.description-post {
+    display: flex;
+}
